@@ -1,0 +1,41 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* search left, links right */
+  background-color: white;
+  padding: 16px 32px;
+}
+
+/* Search input */
+.searchInput {
+  width: 250px;
+  padding: 8px 12px;
+  border-radius: 8px;
+  /* border: none; */
+  /* outline: none; */
+  font-size: 14px;
+}
+
+/* Links container */
+.navbar > div {
+  display: flex;
+  gap: 24px;
+}
+
+/* Remove default link style */
+.navbar a {
+  text-decoration: none;
+}
+
+/* Link text */
+.navbar p {
+  margin: 0;
+  color: black;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.navbar p:hover {
+  color: rgb(51, 178, 195);
+}
