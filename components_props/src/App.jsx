@@ -8,10 +8,10 @@ import { useState } from "react"
 
 function App() {
   const [searchInput,setSearchInput]=useState("")
-    
       const onchangeSearchInput=(event)=>{
           setSearchInput(event.target.value)
           console.log(event.target.value)
+          console.log(event.target)
       }
   
   
