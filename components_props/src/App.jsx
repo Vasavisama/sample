@@ -12,6 +12,8 @@ function App() {
           setSearchInput(event.target.value)
           console.log(event.target.value)
           console.log(event.target)
+          console.log(event.target)
+          console.log(event.target)
       }
   
   
